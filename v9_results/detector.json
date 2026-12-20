@@ -1,0 +1,8 @@
+{
+ "sha": "058b689cb0f01279b499f4d3185c74efbf67775a4bc995ada0ae94ca7c730a1f",
+ "top": 1,
+ "rate_tol": 6,
+ "point_tol": 60,
+ "axis_tol": 20,
+ "line_tol": 30
+}

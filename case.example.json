@@ -1,0 +1,18 @@
+{
+  "video": "local-only.mp4",
+  "start_s": 0,
+  "pre_center_s": 3,
+  "post_s": 8,
+  "pre_sha256": "",
+  "post_sha256": "",
+  "heart_csv": "video-time.csv",
+  "artery_mask": "verified-artery.png",
+  "continuous_original": false,
+  "same_view_verified": false,
+  "hidden_pre_verified": false,
+  "artery_post_verified": false,
+  "sync_verified": false,
+  "fit_pairs": [],
+  "check_pairs": [],
+  "max_error_px": 5
+}

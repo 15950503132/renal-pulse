@@ -1,0 +1,138 @@
+[
+ {
+  "name": "test_3840",
+  "size": [
+   3840,
+   2160
+  ],
+  "frames": 150,
+  "rows": 150,
+  "rate": "25",
+  "predicted_frames": 0,
+  "excluded_frames": 0,
+  "points": 50,
+  "phase_rect": [
+   1008,
+   0,
+   3504,
+   2064
+  ],
+  "warped": 0,
+  "pairs": 149,
+  "states": [
+   "candidate"
+  ],
+  "peaks": [
+   [
+    7.56,
+    78.0
+   ]
+  ],
+  "hit": true
+ },
+ {
+  "name": "test_1920",
+  "size": [
+   1920,
+   1080
+  ],
+  "frames": 180,
+  "rows": 180,
+  "rate": "30",
+  "predicted_frames": 0,
+  "excluded_frames": 0,
+  "points": 60,
+  "phase_rect": [
+   504,
+   0,
+   1752,
+   1032
+  ],
+  "warped": 0,
+  "pairs": 179,
+  "states": [
+   "candidate"
+  ],
+  "peaks": [
+   [
+    4.82,
+    78.0
+   ]
+  ],
+  "hit": true
+ },
+ {
+  "name": "pfMlLui0jhA_clip_0001",
+  "size": [
+   1920,
+   1080
+  ],
+  "frames": 275,
+  "rows": 275,
+  "rate": "25",
+  "predicted_frames": 275,
+  "excluded_frames": 275,
+  "points": 0,
+  "phase_rect": [
+   504,
+   0,
+   1752,
+   1032
+  ],
+  "warped": 155,
+  "pairs": 249,
+  "states": [
+   "unstable",
+   "quiet",
+   "quiet"
+  ]
+ },
+ {
+  "name": "aTSG2tm6baY_clip_0001",
+  "size": [
+   1920,
+   1080
+  ],
+  "frames": 212,
+  "rows": 212,
+  "rate": "30000/1001",
+  "predicted_frames": 212,
+  "excluded_frames": 212,
+  "points": 0,
+  "phase_rect": [
+   504,
+   0,
+   1752,
+   1032
+  ],
+  "warped": 169,
+  "pairs": 179,
+  "states": [
+   "quiet"
+  ]
+ },
+ {
+  "name": "aTSG2tm6baY_clip_0004",
+  "size": [
+   1920,
+   1080
+  ],
+  "frames": 221,
+  "rows": 221,
+  "rate": "30000/1001",
+  "predicted_frames": 221,
+  "excluded_frames": 221,
+  "points": 0,
+  "phase_rect": [
+   504,
+   0,
+   1752,
+   1032
+  ],
+  "warped": 141,
+  "pairs": 179,
+  "states": [
+   "quiet"
+  ]
+ }
+]

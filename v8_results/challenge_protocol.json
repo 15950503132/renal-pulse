@@ -1,0 +1,51 @@
+{
+ "sources": {
+  "D": [
+   "V01",
+   [
+    540,
+    420
+   ]
+  ],
+  "E": [
+   "V07",
+   [
+    1100,
+    738
+   ]
+  ]
+ },
+ "cases": [
+  [
+   "zero",
+   0,
+   0
+  ],
+  [
+   "shift",
+   84,
+   1.25
+  ],
+  [
+   "shift",
+   114,
+   3.0
+  ],
+  [
+   "radial",
+   84,
+   1.25
+  ],
+  [
+   "radial",
+   114,
+   3.0
+  ]
+ ],
+ "hashes": {
+  "v8_source.py": "970ce595cfe8c549be06442964883a4a9434cd0270daa5716c6cc017f10cbde5",
+  "v8_challenge.py": "175d22f1e4842aae28f584a84ef8f1c2ae239eef30c27574cda066667e821b95",
+  "v8_consensus.py": "1f3a0613b3473ea6403cc2308afc370f67a88e16d687ea95259510bb8a6220dc",
+  "v61.py": "c01ec83fafc65894bf91cf591768dd9d9ecc6bbdfbcfab44c40c062dafc71691"
+ }
+}

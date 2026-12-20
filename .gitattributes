@@ -1,0 +1,7 @@
+# Do not alter source bytes used in existing experiment fingerprints.
+*.py -text diff
+*.md text eol=lf
+*.cmd text eol=crlf
+*.json text eol=lf
+*.html text eol=lf
+*.csv text eol=lf

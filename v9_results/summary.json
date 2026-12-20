@@ -1,0 +1,342 @@
+{
+ "original": [
+  {
+   "method": "baseline",
+   "n": 27,
+   "hit": 19,
+   "error": 5.82,
+   "extra": 0,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 3
+  },
+  {
+   "method": "unfolded",
+   "n": 27,
+   "hit": 16,
+   "error": 8.39,
+   "extra": 11,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 3,
+   "zeros": 3
+  },
+  {
+   "method": "blind",
+   "n": 27,
+   "hit": 17,
+   "error": 8.63,
+   "extra": 10,
+   "lines": 27,
+   "line_hit": 0,
+   "controls": 3,
+   "zeros": 3
+  },
+  {
+   "method": "guided",
+   "n": 27,
+   "hit": 21,
+   "error": 10.93,
+   "extra": 2,
+   "lines": 23,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 3
+  },
+  {
+   "method": "mismatch",
+   "n": 27,
+   "hit": 0,
+   "error": null,
+   "extra": 0,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 3
+  },
+  {
+   "method": "combined",
+   "n": 27,
+   "hit": 19,
+   "error": 5.82,
+   "extra": 2,
+   "lines": 2,
+   "line_hit": 0,
+   "controls": 1,
+   "zeros": 3
+  }
+ ],
+ "new": [
+  {
+   "method": "baseline",
+   "n": 8,
+   "hit": 2,
+   "error": 34.34,
+   "extra": 1,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 2
+  },
+  {
+   "method": "unfolded",
+   "n": 8,
+   "hit": 3,
+   "error": 36.37,
+   "extra": 5,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 2,
+   "zeros": 2
+  },
+  {
+   "method": "blind",
+   "n": 8,
+   "hit": 3,
+   "error": 35.76,
+   "extra": 3,
+   "lines": 4,
+   "line_hit": 0,
+   "controls": 1,
+   "zeros": 2
+  },
+  {
+   "method": "guided",
+   "n": 8,
+   "hit": 3,
+   "error": 35.76,
+   "extra": 3,
+   "lines": 4,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 2
+  },
+  {
+   "method": "mismatch",
+   "n": 8,
+   "hit": 0,
+   "error": null,
+   "extra": 0,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 2
+  },
+  {
+   "method": "combined",
+   "n": 8,
+   "hit": 3,
+   "error": 35.76,
+   "extra": 1,
+   "lines": 1,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 2
+  }
+ ],
+ "curves": [
+  {
+   "method": "baseline",
+   "n": 15,
+   "hit": 4,
+   "error": 42.14,
+   "extra": 2,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "unfolded",
+   "n": 15,
+   "hit": 5,
+   "error": 46.03,
+   "extra": 10,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "blind",
+   "n": 15,
+   "hit": 5,
+   "error": 49.14,
+   "extra": 10,
+   "lines": 15,
+   "line_hit": 3,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "guided",
+   "n": 15,
+   "hit": 7,
+   "error": 42.31,
+   "extra": 6,
+   "lines": 13,
+   "line_hit": 5,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "mismatch",
+   "n": 15,
+   "hit": 0,
+   "error": null,
+   "extra": 0,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "combined",
+   "n": 15,
+   "hit": 4,
+   "error": 42.14,
+   "extra": 5,
+   "lines": 3,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  }
+ ],
+ "weak": [
+  {
+   "method": "baseline",
+   "n": 18,
+   "hit": 1,
+   "error": 12.38,
+   "extra": 0,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "unfolded",
+   "n": 18,
+   "hit": 1,
+   "error": 46.03,
+   "extra": 17,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "blind",
+   "n": 18,
+   "hit": 2,
+   "error": 41.93,
+   "extra": 16,
+   "lines": 18,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "guided",
+   "n": 18,
+   "hit": 8,
+   "error": 19.65,
+   "extra": 6,
+   "lines": 14,
+   "line_hit": 2,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "mismatch",
+   "n": 18,
+   "hit": 0,
+   "error": null,
+   "extra": 0,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  },
+  {
+   "method": "combined",
+   "n": 18,
+   "hit": 1,
+   "error": 12.38,
+   "extra": 5,
+   "lines": 5,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 0
+  }
+ ],
+ "all": [
+  {
+   "method": "baseline",
+   "n": 50,
+   "hit": 25,
+   "error": 6.86,
+   "extra": 3,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 5
+  },
+  {
+   "method": "unfolded",
+   "n": 50,
+   "hit": 24,
+   "error": 10.89,
+   "extra": 26,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 5,
+   "zeros": 5
+  },
+  {
+   "method": "blind",
+   "n": 50,
+   "hit": 25,
+   "error": 11.37,
+   "extra": 23,
+   "lines": 46,
+   "line_hit": 3,
+   "controls": 4,
+   "zeros": 5
+  },
+  {
+   "method": "guided",
+   "n": 50,
+   "hit": 31,
+   "error": 12.79,
+   "extra": 11,
+   "lines": 40,
+   "line_hit": 5,
+   "controls": 0,
+   "zeros": 5
+  },
+  {
+   "method": "mismatch",
+   "n": 50,
+   "hit": 0,
+   "error": null,
+   "extra": 0,
+   "lines": 0,
+   "line_hit": 0,
+   "controls": 0,
+   "zeros": 5
+  },
+  {
+   "method": "combined",
+   "n": 50,
+   "hit": 26,
+   "error": 7.2,
+   "extra": 8,
+   "lines": 6,
+   "line_hit": 0,
+   "controls": 1,
+   "zeros": 5
+  }
+ ]
+}

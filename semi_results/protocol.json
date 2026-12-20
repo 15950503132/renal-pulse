@@ -1,0 +1,52 @@
+{
+ "sources": {
+  "A": [
+   "uA6q35o0Yho",
+   207,
+   [
+    1120,
+    706
+   ],
+   "脾切除"
+  ],
+  "B": [
+   "pfMlLui0jhA",
+   174.44,
+   [
+    434,
+    425
+   ],
+   "半结肠切除"
+  ]
+ },
+ "frequency": [
+  60,
+  78,
+  108
+ ],
+ "amplitude": [
+  0.75,
+  2.25,
+  5.0
+ ],
+ "sigma": 58.0,
+ "unit_axis": [
+  0.2800000011920929,
+  0.9599999785423279
+ ],
+ "radius": 60,
+ "tolerance": 6,
+ "zero_control": true,
+ "full_frame": true,
+ "hr": null,
+ "hashes": {
+  "hd_phase.py": "93bcabdb817e95efc91e20a253aa02f9597e6f4906133dc67db111dd91478f54",
+  "hybrid.py": "ad10a608be2a08f0afaf156296e701c682610e77de8b787be6a9a4702525c7eb",
+  "detector.py": "96eaddc879dc938dae1b0b74749eb08ce83bc833824a5c19ec2a34fa7c286f0b",
+  "wave_phase.py": "13fb0a7026c611af65e399993efe6a070907683b3833a729aa138115393c130c",
+  "instrument.py": "df05cda7fd7be6c019a06dba9fb05b7d4601f698b62a8c18408b8266b5cbeb81",
+  "hd_run.py": "d10183fd8f56dd71e8dfe1dc25c992ed8cffa144b351faca8549a88052bc1b0f",
+  "semi_run.py": "2e54ba7b2ce6ce3d47e378ded39d0bb099cab136847be91d0839e83f981c3eae",
+  "best.pt": "391e65f84a30228f8573aeb518a21bda9ac230e0db8d181cebb588783843f126"
+ }
+}

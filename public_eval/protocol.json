@@ -1,0 +1,66 @@
+{
+  "clips": [
+    [
+      "lap_lower",
+      "12002879",
+      100,
+      40,
+      "下方入路与组织游离"
+    ],
+    [
+      "lap_upper",
+      "12002879",
+      166,
+      24,
+      "上极供血血管处理"
+    ],
+    [
+      "lap_pole",
+      "12002879",
+      194,
+      24,
+      "下极供血血管处理"
+    ],
+    [
+      "lap_pedicle",
+      "12002879",
+      226,
+      14,
+      "肾蒂处理"
+    ],
+    [
+      "robot_early",
+      "12974973",
+      108,
+      28,
+      "机器人早期组织剥离"
+    ],
+    [
+      "robot_fat",
+      "12974973",
+      188,
+      36,
+      "机器人脂肪与周围组织分离"
+    ],
+    [
+      "robot_vessel",
+      "12974973",
+      302,
+      40,
+      "机器人血管周围操作"
+    ]
+  ],
+  "md5": {
+    "12002879": "165892266a9f44d70ec5dbf43ae005a2",
+    "12974973": "356a7b22fe50f2cd46a8091578085f8d"
+  },
+  "sha256": {
+    "detector.py": "96eaddc879dc938dae1b0b74749eb08ce83bc833824a5c19ec2a34fa7c286f0b",
+    "deform.py": "7397b6576ec23fc6e68e8b5fb95242a185bbe7752ece2922dce930ddd6b21c12",
+    "wave_phase.py": "13fb0a7026c611af65e399993efe6a070907683b3833a729aa138115393c130c",
+    "phase_run.py": "86a199c035ccbc59bce36efb0dabea5eda9c94653db9a90d80806ca32b675bda",
+    "fusion_run.py": "c6d56af348c1594984bbff775edbf693b157f2875937507cab6f8c60a303e362",
+    "vip_frames.py": "393c7c3794ec81bc3387473bcec33ac7cf1fff5ee88a46e8759fb35ccff7b5cb",
+    "pipeline.py": "13e018c90f3fd9e9906cb1696eaf231b404c3683f4b3fd4c75f7e96efd8387ce"
+  }
+}

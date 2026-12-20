@@ -1,0 +1,328 @@
+[
+ {
+  "file": "00.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.877
+  ],
+  "sha256": "8629638d2b6c30755a33d1d9adbb2f9012b7adb73635ebec00b08dd94c1b4608"
+ },
+ {
+  "file": "01.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.902
+  ],
+  "sha256": "4bbe59897ac3161704e5e89520de5217012c9bd59fbdb25eb6be892d754aef26"
+ },
+ {
+  "file": "02.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.902
+  ],
+  "sha256": "f7205285ebfc0bcdfef753f45f1d0354135d1e20a2b1528c0dd59ceb92a9afc7"
+ },
+ {
+  "file": "03.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.977
+  ],
+  "sha256": "023a875bea7f6ea77fa8e5e0f16cea541d6f6d9cda302848c786cc893e2f82db"
+ },
+ {
+  "file": "04.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.928
+  ],
+  "sha256": "6824f7b63e069db9508d6f3e746d77132614fe34cf8d37d8470a0b3260df1984"
+ },
+ {
+  "file": "05.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.898
+  ],
+  "sha256": "27355b5ec025a3e4605cb780300e1c5e2b713daccce634c3671d49467e592e0d"
+ },
+ {
+  "file": "06.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.928
+  ],
+  "sha256": "ba9ebafbe6f4ffa31648ebbbedef3aac45ef8c409e6732115b718a2501f02119"
+ },
+ {
+  "file": "07.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.924
+  ],
+  "sha256": "b8b676558add5afe4d50802237d316abb4cde081f13eb937250b8f8bb9654a8a"
+ },
+ {
+  "file": "08.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.898
+  ],
+  "sha256": "0de156a3869fa1382918126901353ee504cb3466f4f33204f99167c1999a9765"
+ },
+ {
+  "file": "09.mp4",
+  "source": "A",
+  "frames": 180,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.925
+  ],
+  "sha256": "4b6797c250e2a31eb25fc5095ce6034a70246979e6daddd5d1dd35f336dd3523"
+ },
+ {
+  "file": "all.mp4",
+  "source": "A",
+  "frames": 1800,
+  "rate": "30000/1001",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   1.877,
+   1.902,
+   1.902,
+   1.977,
+   1.928,
+   1.898,
+   1.928,
+   1.924,
+   1.898,
+   1.925
+  ],
+  "sha256": "2ca7732e6052950f0d04f0e7f9ea44f7364abeabd554c05cbb623f729929b50f"
+ },
+ {
+  "file": "00.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.205
+  ],
+  "sha256": "9d0225ca1e608b15347a80ccc9238f1393be663db383939dbca87ded8901fd9a"
+ },
+ {
+  "file": "01.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.221
+  ],
+  "sha256": "54a6779de8273111d73e0b28e1b1fc50987afd083bddf5ab86253934747184f6"
+ },
+ {
+  "file": "02.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.22
+  ],
+  "sha256": "930758f380c9977fcec05f3c69eaf80a6e96678c6b73829ccfafbf19dfb5ee26"
+ },
+ {
+  "file": "03.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.242
+  ],
+  "sha256": "a453547629480d3465a017d9243c9b3b6b6fdb496dbff54e05ce95fbdcf38b97"
+ },
+ {
+  "file": "04.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.221
+  ],
+  "sha256": "d37a2b78a3ce894ae93b509ee02fbb373066deb782822b9cab05f9de2953d45d"
+ },
+ {
+  "file": "05.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.217
+  ],
+  "sha256": "52d2219e95027a5f726128baba8716b05f7d9de596514716825e7e39089191b1"
+ },
+ {
+  "file": "06.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.243
+  ],
+  "sha256": "15629f28770ea8cbd1765a8b65ef5ae8b33c65de0affc5c4c9dd0e9012ea573a"
+ },
+ {
+  "file": "07.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.22
+  ],
+  "sha256": "096318905e5707c129f39c93a4832ab9f8f30a61c1c2a70fc333d5e0067c5b11"
+ },
+ {
+  "file": "08.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.218
+  ],
+  "sha256": "3cf2f365e4ea05935ff11962834dc93250a6287fcc1f54c0f15f7761a22ad959"
+ },
+ {
+  "file": "09.mp4",
+  "source": "B",
+  "frames": 150,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.208
+  ],
+  "sha256": "9065b99ad308da322a46eaf80f8d6fb0db314db4c92b755d2137e99a7800986f"
+ },
+ {
+  "file": "all.mp4",
+  "source": "B",
+  "frames": 1500,
+  "rate": "25",
+  "size": [
+   1920,
+   1080
+  ],
+  "center_diffs": [
+   2.205,
+   2.221,
+   2.22,
+   2.242,
+   2.221,
+   2.217,
+   2.243,
+   2.22,
+   2.218,
+   2.208
+  ],
+  "sha256": "577e9c64a547fcdead12078f1f0e880c35caedbc35da7a9c790559dcac0492f8"
+ }
+]
