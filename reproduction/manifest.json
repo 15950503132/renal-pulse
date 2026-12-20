@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "cases": 55,
+  "sha256": {
+    "motion_A.npz": "0daa00d13e514181d80c10c18800876d2e361c9e34825ba72803535f9f8907d5",
+    "motion_B.npz": "4140ef6a2e21fa2bd673cf983795383ea97caee8702df439fa003db01369d5c7",
+    "motion_C.npz": "05e7fd5e6308ffe4fbd0c679500df62d4213732d4d0ddb9a4e3172fc933a4a8e",
+    "motion_D.npz": "168d69738215aee95f732ae0b45ace69a368a8d51d0096b5f8601262b4707497",
+    "motion_F.npz": "a28f3ebea62c344a27c8b4d832f125391ec2cade464b822dee775cec330f83ab",
+    "../instrument_model/best.pt": "391e65f84a30228f8573aeb518a21bda9ac230e0db8d181cebb588783843f126",
+    "../VIP20K_seg_V2/model.py": "e9e42fccd1a8b3ff08acc69c6c3be4163759be438eee54c4db35548c7f2aa641",
+    "../VIP20K_seg_V2/best.pt": "ab2e75e1ef236c3242c0432a1863a616b29e88ad92e904a52cfece472ae34601"
+  }
+}

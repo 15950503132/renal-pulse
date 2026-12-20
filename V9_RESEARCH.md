@@ -23,7 +23,7 @@ V9 的组织运动折线还不能代表真实血管。没有通过同步心率�
 
 1. 仅查看数值结果可直接在浏览器打开 v9_results/index.html。运行 `python v9_report.py` 可使用归档数据重建这个不含手术影像的页面。SVG 使用预测点、折线与模拟曲线坐标。页面选取了成功和失败的示例。
 2. 重新评分需安装 requirements-research.txt，在仓库目录执行 `python v9_eval.py` 和 `python v9_report.py`。这里重用已经存档的盲检与参考频率输出。运行 `python -m unittest test_v9` 可验证周期累积、异常抑制、心率时间覆盖、配准保护及统计一致性。
-3. 从视频重跑还需要本地授权原片、器械权重、VIP20K_seg_V2 的模型定义和 best.pt、V6 至 V8 缓存、FFmpeg 与 ffprobe。先参照 README.md、V7_RESEARCH.md、V8_RESEARCH.md 准备数据。原先的三段背景位于 ATLAS。旧版 Windows 路径按本机情况设置。v8_inputs.py 的模型位于项目同级目录。视频和权重未打包。
+3. 从视频重跑还需要本地授权原片、器械权重、VIP20K_seg_V2 的模型定义和 best.pt、V6 至 V8 缓存、FFmpeg 与 ffprobe。先参照 README.md、V7_RESEARCH.md、V8_RESEARCH.md 准备数据。原先的三段背景位于 ATLAS。旧版 Windows 路径按本机情况设置。模型位于仓库内的 instrument_model 和 VIP20K_seg_V2 文件夹，视频未打包。可先运行 python replay_motion.py，从已经保存的轨迹复核 55 组盲检和同频检测结果。
 
 ```powershell
 python v9_baseline.py

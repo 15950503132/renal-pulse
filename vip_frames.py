@@ -12,7 +12,7 @@ import numpy as np
 from pipeline import decode, FPS, WIDTH
 
 HERE = Path(__file__).resolve().parent
-MODEL = HERE.parent/'VIP20K_seg_V2'
+MODEL = HERE/'VIP20K_seg_V2'
 ATLAS = Path.home()/'Documents/Codex/2026-12-12/e-o-c/outputs/ATLAS-120K'
 PREVIOUS = HERE/'ATLAS_results'
 CACHE = HERE/'vip_cache'

@@ -59,3 +59,12 @@
 !/v9_results/blind.json
 !/v9_results/guided.json
 !/v9_results/v8_replay.json
+!/instrument_model/best.pt
+!/VIP20K_seg_V2/
+!/VIP20K_seg_V2/model.py
+!/VIP20K_seg_V2/best.pt
+!/VIP20K_seg_V2/test.json
+!/public_eval/protocol_bundled.json
+!/reproduction/
+!/reproduction/manifest.json
+!/reproduction/motion_?.npz

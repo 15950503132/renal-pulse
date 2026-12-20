@@ -17,7 +17,7 @@ def verify(movie,count):
 
 def report():
     clips=[]
-    protocol=json.loads((ROOT/'protocol.json').read_text(encoding='utf8'))
+    protocol=json.loads((ROOT/'protocol_bundled.json').read_text(encoding='utf8'))
     assert all(hashlib.sha256((HERE/k).read_bytes()).hexdigest()==v for k,v in protocol['sha256'].items())
     for name,pmc,start,dt,label in CLIPS:
         source=ROOT/name
@@ -53,7 +53,7 @@ def report():
         detail+='<tr>'+''.join(f'<td>{s}</td>' for s in fields)+'</tr>'
     detail+="""</tbody></table>
     <p>两篇病例报告的手术录像均经过编辑，片内速度未确认。第一段为腹腔镜根治性肾切除，第二段为单孔机器人肾切除。按手术阶段预选 7 个时段，再用固定算法处理，未根据检测结果调整参数。四秒与六秒窗口共享中心时刻，每两秒一次。两算法采用同一片段和频带，判读时长可能不同。无同步心率或隐藏肾动脉逐帧真值。无候选既不能证明局部没有动脉，也不能用于估计灵敏度和误报率。</p>
-    <p><a href="protocol.json">选段与代码校验记录</a>　<a href="paired.csv">逐窗 CSV</a></p></section>
+    <p><a href="protocol_bundled.json">选段与代码校验记录</a>　<a href="paired.csv">逐窗 CSV</a></p></section>
     <section><h2>单独对照 · 真实静帧上加入人工位移</h2>
     <p>从每个片段的时间中点提取一帧，叠加相机平移和缓慢变形，在画面中央加入每分钟 78 次的局部位移。真实视频中的器械运动、遮挡、剪辑和组织变化没有被完整模拟。此组只测信号恢复，不属于真实血管定位结果。</p>
     <table><thead><tr><th>方法</th><th>0.35 px 命中</th><th>1.0 px 命中</th><th>合计命中</th><th>无局部位移时出圈</th></tr></thead><tbody>"""

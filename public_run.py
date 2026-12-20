@@ -25,7 +25,7 @@ FILES=['detector.py','deform.py','wave_phase.py','phase_run.py','fusion_run.py',
 def evaluate():
     cv.setNumThreads(4)
     manifest=dict(clips=CLIPS,md5=MD5,sha256={p:hashlib.sha256((HERE/p).read_bytes()).hexdigest() for p in FILES})
-    lock=ROOT/'protocol.json'
+    lock=ROOT/'protocol_bundled.json'
     payload=json.dumps(manifest,ensure_ascii=False,indent=2)
     if lock.exists():
         assert lock.read_text(encoding='utf8')==payload
