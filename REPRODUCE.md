@@ -37,3 +37,19 @@ python -m unittest test_v9
 本次复核在 Windows、Python 3.8.20、PyTorch 1.13.1+cu116、NumPy 1.23.5、OpenCV 4.8.0、SciPy 1.9.1、Pillow 9.5.0、imageio-ffmpeg 0.5.1 上执行。此环境用于记录历史实验。requirements-research.txt 是新环境安装范围，包含较新的 PyTorch 版本，本次未逐个测试所有依赖组合。
 
 以上流程从运动提取之后开始。若要从原始视频重新估计运动、复跑真实录像、重新训练网络，需要自行获得授权的源数据、FFmpeg 和 ffprobe。不要把源视频、训练图像或患者资料提交到仓库。仅在完整本地环境中使用 replay_motion.py --export 重建数值包。早期公开录像的旧代码哈希保存在 public_eval/protocol.json，仓库内模型路径版使用独立的 public_eval/protocol_bundled.json，仅 vip_frames.py 的代码指纹发生变化。
+## V10、V11 及公开肾门录像
+
+从仓库根目录运行 `python v10_eval.py`、`python v10_eval.py --renal` 和 `python v11_eval.py dev`，可复核已打包的运动轨迹或已保存预测。V11 的新增模拟结果见 [逐组评分](v11_results/new.csv)，重跑这些模拟需按 [V11 说明](V11_RESEARCH.md) 准备本机原片及缓存。
+
+[公开录像逐窗结果](public_hilum/windows.csv)及三个时段的 JSON 不含影像。演示页使用本机视频与截图。若要重建高清运动缓存，请在有权使用同一版本 1080p 原片的本机环境中，将源文件放到 `public_hilum/index.bin`，并让 `public_hilum/v11_extended.bin` 指向同一完整文件。以下命令在独立副本中执行，会重新生成逐窗结果。原片视频流索引为 1，帧率为 30000/1001。
+
+```powershell
+ffprobe -v error -show_entries packet=stream_index,pts_time -of json -o public_hilum/packets.json public_hilum/index.bin
+python public_hilum/analyze.py 516 44
+python public_hilum/analyze.py 554 21
+python public_hilum/analyze.py 628 12
+python public_hilum/audit.py
+python public_hilum/render.py
+python v11_fox.py
+python v11_demo.py
+```

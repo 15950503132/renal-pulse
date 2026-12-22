@@ -1,0 +1,38 @@
+{
+ "v10": {
+  "n": 48,
+  "hit": 24,
+  "weak_n": 24,
+  "weak_hit": 5,
+  "wrong": 4,
+  "quiet": 20,
+  "neg": 12,
+  "controls": 3,
+  "median_error": 27.86,
+  "line": null
+ },
+ "region": {
+  "n": 48,
+  "hit": 25,
+  "weak_n": 24,
+  "weak_hit": 4,
+  "wrong": 2,
+  "quiet": 21,
+  "neg": 12,
+  "controls": 1,
+  "median_error": 25.22,
+  "line": null
+ },
+ "v11": {
+  "n": 48,
+  "hit": 26,
+  "weak_n": 24,
+  "weak_hit": 5,
+  "wrong": 5,
+  "quiet": 17,
+  "neg": 12,
+  "controls": 3,
+  "median_error": 24.16,
+  "line": null
+ }
+}

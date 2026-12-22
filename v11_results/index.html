@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V11 · 肾门周期运动复核</title>
+<style>
+body{margin:0;background:#091a29;color:#f2f7fa;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1120px;margin:22px auto;padding:0 3% 42px}h1{font-size:clamp(22px,3vw,32px);margin:2px 0}small,p{color:#b6cbda}a,b,small{color:#60e3d2}strong{color:#ffce7b}video{display:block;width:100%;aspect-ratio:16/9;background:black;border-radius:10px}button{color:white;border:1px solid #3c5d75;border-radius:6px;background:#112d42;padding:8px 12px;cursor:pointer;margin:0 7px 9px 0;font:inherit}button:hover,button:focus{background:#1b5e5c}section{padding:16px 22px;background:#10293c;border-radius:10px;margin:18px 0}td,th{padding:8px;border-bottom:1px solid #2d4354;text-align:left}table{width:100%;font-size:15px}a{margin-right:16px}h2{font-size:19px;margin:0 0 9px}p{margin:8px 0 14px}
+</style><main>
+<small>RENAL PULSE　 /　 V11　 /　 FOX CHASE CANCER CENTER</small>
+<h1>肾门组织的周期运动复核</h1>
+<p>60 个重叠窗口中，42 个通过质量检查。<b>V10 保留 1 窗</b>，<strong>V11 区域检测补充 6 窗</strong>。没有候选通过跨窗持续性检查。</p>
+<video id="v" controls muted playsinline preload="metadata" poster="shot_546.jpg" src="V11_fox_60s.mp4"></video>
+<p>选择原片时间，暂停检查候选位置。每窗仅显示首选点，蓝色轮廓表示器械排除区。</p>
+<div id="controls"></div>
+<section><h2>怎样理解录像里的圆圈</h2>
+<p>原始教学录像未注入信号。08:54 的 56 次/分是上版候选。09:14 和 09:15 的首选点都为 50 次/分，两个窗口高度重叠，不能当作独立确认。09:15 同一窗口另有一个 66 次/分的次选点。估计频率按录像时间计算。</p>
+<p>另测 10:50–11:08 的夹闭操作章节，13 个可用窗口均未报点。没有同步心率、可靠夹闭时刻或独立暴露后动脉标注。<strong>无法确认实际动脉位置，也不能由未报点推断血流变化或排除血管。</strong></p>
+<a href="fox.csv">原片逐窗记录</a><a href="bridge.json">表面追踪</a><a href="placement.json">夹闭片段</a><a href="https://physicianresources.foxchase.org/videos/retroperitoneoscopic-robot-assisted-partial-nephrectomy-on-morbidly-obese-patient-with-tumor-in-the-upper-pole">医院教学页</a></section>
+<section><h2>新增半合成试验 · 首选点评分</h2>
+<table><tr><th>版本</th><th>命中</th><th>偏离</th><th>未报点</th><th>对照出点</th></tr>
+<tr><td>V10</td><td>24/48</td><td>4</td><td>20</td><td>3/12</td></tr>
+<tr><td>V11</td><td>26/48</td><td>5</td><td>17</td><td>3/12</td></tr></table>
+<p>两个新增命中均来自同一片段、等效 2.4 像素位移。0.8 像素组仍为 5/24。6 段可用背景仅来自 2 个视频来源，测试的是模拟信号位置。无法由此估计临床准确率。</p>
+<a href="new.csv">新增试验</a><a href="renal.csv">既有肾手术背景</a><a href="dev.csv">开发集</a><a href="protocol.json">实验参数</a></section>
+</main><script>
+const player=document.getElementById('v');
+for(const [i,t] of [[0,'开头'],[15,'08:54'],[22,'09:01'],[27,'09:06'],[29,'09:08'],[35,'09:14'],[36,'09:15'],[47,'09:26'],[53,'夹闭章节']]){
+ const btn=document.createElement('button');btn.textContent=t;btn.onclick=()=>{player.pause();player.currentTime=i===0?0:((i*30+15-(i>=38?1:0))*1001/30000+.005)};document.getElementById('controls').appendChild(btn)
+}</script></html>

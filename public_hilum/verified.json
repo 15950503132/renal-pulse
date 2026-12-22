@@ -1,0 +1,18 @@
+{
+ "fox_focus.mp4": {
+  "width": 1920,
+  "height": 1080,
+  "r_frame_rate": "30000/1001",
+  "duration": "6.006000",
+  "nb_read_frames": "180",
+  "sha256": "b4c0114dcdf41cc06ca9510706e23b99e30b506c9970af94f55e1b4f27191b3e"
+ },
+ "fox_compare.mp4": {
+  "width": 1920,
+  "height": 1080,
+  "r_frame_rate": "30000/1001",
+  "duration": "60.026633",
+  "nb_read_frames": "1799",
+  "sha256": "f2c00c1e4f8e11249fe9f25678c63439eaef3d59b23120938c053d581ac4e676"
+ }
+}

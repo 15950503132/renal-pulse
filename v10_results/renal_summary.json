@@ -1,0 +1,38 @@
+{
+ "v9": {
+  "n": 30,
+  "hit": 9,
+  "weak_n": 10,
+  "weak_hit": 1,
+  "wrong": 20,
+  "quiet": 1,
+  "median_hit_error": 32.42,
+  "curve_hits": null,
+  "control_n": 10,
+  "control_spots": 9
+ },
+ "plain": {
+  "n": 30,
+  "hit": 12,
+  "weak_n": 10,
+  "weak_hit": 2,
+  "wrong": 8,
+  "quiet": 10,
+  "median_hit_error": 24.42,
+  "curve_hits": null,
+  "control_n": 10,
+  "control_spots": 4
+ },
+ "v10": {
+  "n": 30,
+  "hit": 14,
+  "weak_n": 10,
+  "weak_hit": 3,
+  "wrong": 0,
+  "quiet": 16,
+  "median_hit_error": 25.04,
+  "curve_hits": null,
+  "control_n": 10,
+  "control_spots": 0
+ }
+}

@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>肾动脉分离 · V9 与 V10 原片复核</title><style>
+body{background:#081723;color:#f1f6fb;margin:0;font:16px/1.7 "Microsoft YaHei",sans-serif}main{max-width:1180px;margin:24px auto;padding:0 3% 42px}h1{font-size:clamp(20px,3vw,30px);margin:2px 0}small,p{color:#b6cbda}a,b,small{color:#60e3d2}strong{color:#ffce7b}video{display:block;width:100%;aspect-ratio:16/9;background:black;border-radius:10px}button{color:white;border:1px solid #3c5d75;border-radius:6px;background:#112d42;padding:9px 14px;cursor:pointer;margin:0 8px 10px 0;font:inherit}button:hover,button.active{background:#1b5e5c}section{padding:16px 22px;background:#10293c;border-radius:10px;margin:18px 0}td,th{padding:8px;border-bottom:1px solid #2d4354;text-align:left}table{width:100%}a{margin-right:20px}h2{font-size:19px;margin:0 0 9px}
+</style><main>
+<small>RENAL PULSE　 /　 FOX CHASE CANCER CENTER　 /　 1080p</small>
+<h1>肾动脉分离与夹闭章节的局部运动检测</h1>
+<p>无模拟注入，未输入心率。<b>青色圈显示 V10</b>，<strong>黄色圈显示 V9</strong>，浅蓝色轮廓显示器械排除区。画面只标首选位置。</p>
+<button class="active" onclick="playClip(this,0,0)">6 秒候选复核</button><button onclick="playClip(this,1,0)">一分钟对照</button><button onclick="playClip(this,1,14.5)">跳到 08:54 附近</button><button onclick="playClip(this,1,53.05)">夹闭章节</button>
+<video id="movie" controls muted playsinline preload="metadata" poster="focus.jpg" src="fox_focus.mp4"></video>
+<section><h2>原片 08:54.034　 /　 仅一次候选事件</h2>
+<p>V10 在原画面 (808, 373) 检出约 56 次/分的周期运动，有 9 条邻近轨迹支持，拟合分数 0.461，门槛 0.45。V9 首选点为 (833, 209)，约 54 次/分。两者相距 166 像素。特写跟随该窗口内的运动轨迹，波形来自候选附近 5 条轨迹。6 秒画面只代表一次离线检测。</p>
+<p>把窗口后移约半秒，V10 在邻近区域再次报出 56 次/分。两个窗口共享约 5.5 秒，前后平移约一秒均未再次通过。候选轨迹与模型预测的器械排除区间距最小约 105 原片像素。器械仍可能带动周边组织。</p>
+<strong>无法根据这段录像确认肾动脉位置或实际心率，也不能凭未报点排除血管。</strong></section>
+<h2>窗口统计</h2><table><thead><tr><th>原片取样段</th><th>总窗口</th><th>质量通过</th><th>V9 报点</th><th>V10 报点</th></tr></thead>
+<tbody><tr><td>08:36–09:35　分离</td><td>53</td><td>40</td><td>37</td><td>1</td></tr><tr><td>10:28–10:40　夹闭章节</td><td>7</td><td>2</td><td>2</td><td>0</td></tr></tbody></table>
+<p>每隔约一秒分析约六秒，追踪困难时回退到四秒。窗口重叠，报点数不代表血管数或正确率。演示取每窗中心约一秒串联，在第 53 秒切换章节。使用原始 1920 × 1080 像素进行复数小波测量，视频时间戳约 29.97 帧/秒。教学片经过剪辑，无法确认全程原速，目标窗口中有 3 对相邻画面变化极小。未提供同步心电、直接动脉掩膜或暴露前后配准。仅供本地研究复核。</p>
+<a href="https://physicianresources.foxchase.org/videos/retroperitoneoscopic-robot-assisted-partial-nephrectomy-on-morbidly-obese-patient-with-tumor-in-the-upper-pole">医院原始教学页</a><a href="windows.csv">逐窗结果 CSV</a><a href="audit_516_540.json">窗口平移复核</a><a href="verified.json">视频校验</a>
+</main><script>
+function playClip(button,idx,t){const v=document.getElementById('movie');const f=['fox_focus.mp4','fox_compare.mp4'][idx];if(v.getAttribute('src')!==f){v.removeAttribute('poster');v.setAttribute('src',f)}v.currentTime=t;v.play();document.querySelectorAll('button').forEach(x=>x.classList.toggle('active',x===button))}
+</script></html>

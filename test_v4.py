@@ -57,9 +57,17 @@ class HybridTests(unittest.TestCase):
             self.assertFalse(a&b)
 
     def test_baselines(self):
-        protocol=json.loads((ROOT/'protocol.json').read_text(encoding='utf8'))
+        original=json.loads((ROOT/'protocol.json').read_text(encoding='utf8'))
+        protocol=json.loads((ROOT/'protocol_bundled.json').read_text(encoding='utf8'))
         for name,digest in protocol['sha256'].items():
             self.assertEqual(hashlib.sha256((HERE/name).read_bytes()).hexdigest(),digest,name)
+        # Also prove that reverting only the model directory restores the full original manifest.
+        source=(HERE/'vip_frames.py').read_bytes()
+        bundled=b"MODEL = HERE/'VIP20K_seg_V2'"
+        self.assertEqual(source.count(bundled),1)
+        old=source.replace(bundled,b"MODEL = HERE.parent/'VIP20K_seg_V2'")
+        protocol['sha256']['vip_frames.py']=hashlib.sha256(old).hexdigest()
+        self.assertEqual(protocol,original)
 
 
 if __name__=='__main__':

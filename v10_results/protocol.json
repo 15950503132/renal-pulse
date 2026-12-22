@@ -1,0 +1,82 @@
+{
+ "clips": [
+  [
+   "lap_lower",
+   133
+  ],
+  [
+   "lap_pole",
+   211
+  ],
+  [
+   "robot_early",
+   115
+  ],
+  [
+   "robot_fat",
+   205
+  ],
+  [
+   "robot",
+   101
+  ],
+  [
+   "hand",
+   61
+  ]
+ ],
+ "cases": [
+  [
+   "zero",
+   0,
+   0
+  ],
+  [
+   "transient",
+   0,
+   2.5
+  ],
+  [
+   "shift",
+   73,
+   0.75
+  ],
+  [
+   "shift",
+   73,
+   1.5
+  ],
+  [
+   "shift",
+   73,
+   3.0
+  ],
+  [
+   "expand",
+   101,
+   0.75
+  ],
+  [
+   "expand",
+   101,
+   1.5
+  ],
+  [
+   "expand",
+   101,
+   3.0
+  ]
+ ],
+ "tolerance_1920": 60,
+ "rate_tolerance": 6,
+ "sha256": {
+  "v10_phase.py": "e288ffffe5b31c01d56f6102afdb69c69116943e06c3cb6d37ad4892a82c5044",
+  "v10_challenge.py": "9571936f41430c996bab6ea46240c681e8ad30f3b84655dff26448bf01d87973",
+  "v9_phase.py": "058b689cb0f01279b499f4d3185c74efbf67775a4bc995ada0ae94ca7c730a1f",
+  "v6_phase.py": "5046e79e0ab507d0b17c81cf7ec04339151c3d4e45d8528020e49a0fbfa47602",
+  "wave_phase.py": "13fb0a7026c611af65e399993efe6a070907683b3833a729aa138115393c130c",
+  "hybrid.py": "ad10a608be2a08f0afaf156296e701c682610e77de8b787be6a9a4702525c7eb",
+  "instrument.py": "df05cda7fd7be6c019a06dba9fb05b7d4601f698b62a8c18408b8266b5cbeb81",
+  "instrument_model/best.pt": "391e65f84a30228f8573aeb518a21bda9ac230e0db8d181cebb588783843f126"
+ }
+}

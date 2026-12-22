@@ -1,0 +1,99 @@
+{
+ "new": [
+  [
+   "robot_fat",
+   193
+  ],
+  [
+   "robot_fat",
+   217
+  ],
+  [
+   "robot_early",
+   129
+  ],
+  [
+   "robot",
+   119
+  ],
+  [
+   "fox",
+   534
+  ],
+  [
+   "fox",
+   550
+  ],
+  [
+   "fox",
+   562
+  ]
+ ],
+ "factors": [
+  [
+   "zero",
+   0,
+   0
+  ],
+  [
+   "transient",
+   0,
+   2.5
+  ],
+  [
+   "shift",
+   82,
+   0.8
+  ],
+  [
+   "shift",
+   82,
+   2.4
+  ],
+  [
+   "shift",
+   109,
+   0.8
+  ],
+  [
+   "shift",
+   109,
+   2.4
+  ],
+  [
+   "expand",
+   82,
+   0.8
+  ],
+  [
+   "expand",
+   82,
+   2.4
+  ],
+  [
+   "expand",
+   109,
+   0.8
+  ],
+  [
+   "expand",
+   109,
+   2.4
+  ]
+ ],
+ "tol_1920": 60,
+ "tol_rate": 6,
+ "top": 1,
+ "sha256": {
+  "v10_phase.py": "e288ffffe5b31c01d56f6102afdb69c69116943e06c3cb6d37ad4892a82c5044",
+  "v11_phase.py": "a85126c96f80b22173564f40f4fe8f97d69697a9d0f5b2207e34c18dcbb4161b",
+  "v6_phase.py": "5046e79e0ab507d0b17c81cf7ec04339151c3d4e45d8528020e49a0fbfa47602",
+  "v9_phase.py": "058b689cb0f01279b499f4d3185c74efbf67775a4bc995ada0ae94ca7c730a1f",
+  "v11_cases.py": "f161ad6f88b195bdb4109877817e12560ab3206b2851843dc64ee74efb430ce2",
+  "v11_eval.py": "df27a6ed018c56a42fca8a7c071c0dd7cd731dd8bcc4ffb49d424e89f2f8bef7",
+  "v10_challenge.py": "9571936f41430c996bab6ea46240c681e8ad30f3b84655dff26448bf01d87973",
+  "hybrid.py": "ad10a608be2a08f0afaf156296e701c682610e77de8b787be6a9a4702525c7eb",
+  "instrument_model/best.pt": "391e65f84a30228f8573aeb518a21bda9ac230e0db8d181cebb588783843f126",
+  "wave_phase.py": "13fb0a7026c611af65e399993efe6a070907683b3833a729aa138115393c130c"
+ }
+}
